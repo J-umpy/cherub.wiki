@@ -1,6 +1,6 @@
 Please scroll to the version number you're using
 
-Note: Version Beta 1.0 was removed due to it containing some sensitive information. I re-uploaded Beta 1.1 and labelled it the same way as Beta 1.1 was labelled, but the file .py file *no longer exists*
+Note: Documentation for Beta 1.0 is coming soon, but it barely runs as-is, so it's going to take a long time to figure out how I made it run and how other people can do the same.
 
 # Version Beta 1.1
 To set up this version of cherub, you'll python 3.7.3 or higher, and you'll need to install the following dependencies (some aren't referenced anywhere other than the first few lines, but are necessary to run anyways):
