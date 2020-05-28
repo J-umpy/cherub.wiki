@@ -1,0 +1,2 @@
+- [SQLite Branch Install Guide](https://github.com/Jumpyvonvagabond/cherub/wiki/Setup-and-Installation#sqlite-branch)
+- [Google Sheets Branch Install Guide](https://github.com/Jumpyvonvagabond/cherub/wiki/Setup-and-Installation#google-sheets-branch)
