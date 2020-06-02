@@ -2,14 +2,15 @@
 
 ### Requirements
 **Windows**
-- [SQLite 3.32](https://www.sqlite.org/download.html)
+- None, just download and run it
 
 **OS X & Linux**
 
 - [SQLite 3.32](https://www.sqlite.org/download.html)
+- [Python 3.7.6](https://www.python.org/downloads/release/python-376/)
 - [Discord.py v1.3](https://github.com/Rapptz/discord.py/releases/tag/v1.3.3)
+- Run discord-data-collection.py
 
-On Windows, run the included executable, and on OS X and Linux run discord-data-collection.py
 
 
 ***
