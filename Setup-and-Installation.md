@@ -20,7 +20,7 @@
 ## Google Sheets Branch
 This branch exists for educational purposes only, and this guide is for reverse-engineering purposes only. Please do not use the Google Sheets Branch, as it violates Discord ToS
 ### Version Beta 1.1
-To set up this version of cherub, you'll python 3.7.3 or higher, and you'll need to install the following dependencies (some aren't referenced anywhere other than the first few lines, but are necessary to run anyways):
+To set up this version of cherub, you'll need Python 3.7.3 or higher, and you'll need to install the following dependencies (some aren't referenced anywhere other than the first few lines, but are necessary to run anyways):
 - gspread
 - oauth2client
 - discord
