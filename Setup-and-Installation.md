@@ -1,3 +1,7 @@
+# Instructions
+Choose either SQLite (preferred method) or Google Sheets
+
+
 ## SQLite Branch
 
 ### Requirements
